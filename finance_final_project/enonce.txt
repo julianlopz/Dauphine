@@ -1,0 +1,24 @@
+Vous trouverez en pièce jointe tous les notebooks présentés lors du dernier TP et, ci-dessous, les énoncés des projets à rendre. Un seul des trois sujets est à choisir, bien sûr.
+Veuillez trouver ci-dessous les sujets des projets ainsi que les notebooks qui serviront de benchmark. Libre à vous de repartir de zéro si vous préférez. Vous pouvez réaliser les projets à deux.
+
+Pour le sujet que vous choisirez, je ne jugerai pas la qualité de votre code, mais la réflexion métier et l’explication des « résultats » que vous obtiendrez.
+
+
+
+Sujet 1 : les réclamations clients : Battre le score obtenu lors du TP3 en créant de nouvelles features ou en adoptant une nouvelle approche pour l’identification des litiges. (Lien Kaggle vers le dataset)
+https://www.kaggle.com/datasets/selener/consumer-complaint-database?resource=download
+
+
+Sujet 2 : le risque de crédit : Améliorer les performances du modèle dans « TP2 - Live credit improve-model-performance-by-feature-selection ». La métrique que vous devez améliorer est la précision (si possible, atteindre 20 %) tout en gardant un recall supérieur à 80-85 %. Je remets le TP en pièce jointe. Dans le TP2, la précision est de 0.12938443670150987 et le recall de 0.9267886855241264. (Lien Kaggle vers le dataset)
+https://www.kaggle.com/datasets/ranadeep/credit-risk-dataset
+
+
+Sujet 3 : la finance de marché : Lien Kaggle
+Le sujet :
+Construire une analyse qui permet d’identifier les entreprises qui ont des tweets positifs / négatifs / neutres. Construire une analyse corrélant les tweets aux hausses et aux baisses d’un titre. Construire un modèle qui permet de prédire la hausse ou la baisse sur une période donnée (pas forcément à la journée) en fonction des tweets disponibles.
+
+Vous trouverez en pièce jointe trois fichiers : Stock Price from Tweeter Sentiment Analysis.zip, sentiment-analysis-on-stock-tweets.ipynb, stock-prediction-gan-twitter-sentiment-analysis.ipynb. 
+Dans « Stock Price from Tweeter Sentiment Analysis.zip », il y a deux fichiers : un fichier qui contient des tweets sur des entreprises cotées en bourse et un fichier qui contient les valorisations des titres de ces entreprises. Je vous ai également mis deux notebooks partagés par des contributeurs de Kaggle afin que vous puissiez démarrer le sujet.
+https://www.kaggle.com/datasets/equinxx/stock-tweets-for-sentiment-analysis-and-prediction/data
+
+

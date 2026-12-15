@@ -22,3 +22,8 @@ unsupervised_learning/project/final_notebook/*.html
 
 #Deep learning files
 deep_learning/project/data/
+
+#Final project files
+finance_final_project/sujet_1_consumer_complaint/data/
+finance_final_project/sujet_2_risque_de_credit/data/
+finance_final_project/sujet_3_stock_price_and_twitter/data/
